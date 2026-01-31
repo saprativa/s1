@@ -1,12 +1,14 @@
 from vllm import LLM, SamplingParams
 from transformers import AutoTokenizer
 
+path = "/home/cfiltlab/23d0372/models/s1.1-32B"
+
 model = LLM(
-    "simplescaling/s1",
+    path,
     tensor_parallel_size=2,
 )
 tok = AutoTokenizer.from_pretrained(
-    "simplescaling/s1"
+    path
 )
 
 stop_token_ids = tok("<|im_end|>")["input_ids"]

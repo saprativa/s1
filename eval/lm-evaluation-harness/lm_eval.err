@@ -1,0 +1,33 @@
+/home/cfiltlab/23d0372/miniconda3/envs/llm-env/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+2026-01-29:02:41:13,618 INFO     [__main__.py:291] Verbosity set to INFO
+2026-01-29:02:41:21,145 INFO     [__init__.py:464] The tag pawsx is already registered as a group, this tag will not be registered. This may affect tasks you want to call.
+2026-01-29:02:41:29,007 INFO     [__main__.py:388] Selected Tasks: ['aime24_figures', 'aime24_nofigures']
+2026-01-29:02:41:29,065 INFO     [evaluator.py:161] Setting random seed to 0 | Setting numpy seed to 1234 | Setting torch manual seed to 1234
+2026-01-29:02:41:29,065 WARNING  [evaluator.py:172] generation_kwargs specified through cli, these settings will update set parameters in yaml tasks. Ensure 'do_sample=True' for non-greedy decoding!
+2026-01-29:02:41:29,065 INFO     [evaluator.py:198] Initializing dummy model, with arguments: {}
+Using the latest cached version of the dataset since simplescaling/aime24_figures couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-01-29:02:41:29,076 WARNING  [load.py:1442] Using the latest cached version of the dataset since simplescaling/aime24_figures couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /home/cfiltlab/23d0372/.cache/huggingface/datasets/simplescaling___aime24_figures/default/0.0.0/ba16fd97dd9adf50c55e4f55959e8539da401e01 (last modified on Thu Jan 29 02:39:42 2026).
+2026-01-29:02:41:29,080 WARNING  [cache.py:94] Found the latest cached dataset configuration 'default' at /home/cfiltlab/23d0372/.cache/huggingface/datasets/simplescaling___aime24_figures/default/0.0.0/ba16fd97dd9adf50c55e4f55959e8539da401e01 (last modified on Thu Jan 29 02:39:42 2026).
+2026-01-29:02:41:30,156 WARNING  [task.py:338] [Task: aime24_figures] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+Map:   0%|          | 0/30 [00:00<?, ? examples/s]Map: 100%|██████████| 30/30 [00:00<00:00, 89.47 examples/s]Map: 100%|██████████| 30/30 [00:00<00:00, 88.38 examples/s]
+2026-01-29:02:41:30,504 WARNING  [task.py:338] [Task: aime24_figures] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+Using the latest cached version of the dataset since simplescaling/aime24_nofigures couldn't be found on the Hugging Face Hub (offline mode is enabled).
+2026-01-29:02:41:30,524 WARNING  [load.py:1442] Using the latest cached version of the dataset since simplescaling/aime24_nofigures couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /home/cfiltlab/23d0372/.cache/huggingface/datasets/simplescaling___aime24_nofigures/default/0.0.0/0d2b1ca651bd2429e8da466b6e0e2c400d487808 (last modified on Thu Jan 29 02:41:18 2026).
+2026-01-29:02:41:30,536 WARNING  [cache.py:94] Found the latest cached dataset configuration 'default' at /home/cfiltlab/23d0372/.cache/huggingface/datasets/simplescaling___aime24_nofigures/default/0.0.0/0d2b1ca651bd2429e8da466b6e0e2c400d487808 (last modified on Thu Jan 29 02:41:18 2026).
+2026-01-29:02:41:30,567 WARNING  [task.py:338] [Task: aime24_nofigures] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+Map:   0%|          | 0/30 [00:00<?, ? examples/s]Map: 100%|██████████| 30/30 [00:00<00:00, 1562.14 examples/s]
+2026-01-29:02:41:30,588 WARNING  [task.py:338] [Task: aime24_nofigures] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+2026-01-29:02:41:30,594 INFO     [evaluator.py:279] Setting fewshot random generator seed to 1234
+2026-01-29:02:41:30,595 INFO     [evaluator.py:279] Setting fewshot random generator seed to 1234
+2026-01-29:02:41:30,602 INFO     [task.py:430] Building contexts for aime24_nofigures on rank 0...
+  0%|          | 0/30 [00:00<?, ?it/s]100%|██████████| 30/30 [00:00<00:00, 87320.69it/s]
+2026-01-29:02:41:30,606 INFO     [task.py:430] Building contexts for aime24_figures on rank 0...
+  0%|          | 0/30 [00:00<?, ?it/s]100%|██████████| 30/30 [00:00<00:00, 96494.72it/s]
+2026-01-29:02:41:30,609 INFO     [evaluator.py:495] Running generate_until requests
+  0%|          | 0/60 [00:00<?, ?it/s]100%|██████████| 60/60 [00:00<00:00, 1700393.51it/s]
+2026-01-29:02:41:58,861 INFO     [evaluation_tracker.py:207] Saving results aggregated
+2026-01-29:02:41:58,878 INFO     [evaluation_tracker.py:291] Saving per-sample results for: aime24_figures
+2026-01-29:02:41:58,895 INFO     [evaluation_tracker.py:291] Saving per-sample results for: aime24_nofigures

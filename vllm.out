@@ -1,0 +1,98 @@
+INFO 01-29 01:30:41 config.py:1861] Downcasting torch.float32 to torch.float16.
+INFO 01-29 01:30:49 config.py:350] This model supports multiple tasks: {'generate', 'embedding'}. Defaulting to 'generate'.
+INFO 01-29 01:30:49 config.py:1020] Defaulting to use mp for distributed inference
+INFO 01-29 01:30:49 llm_engine.py:249] Initializing an LLM engine (v0.6.4.post1) with config: model='/home/cfiltlab/23d0372/models/s1.1-32B', speculative_config=None, tokenizer='/home/cfiltlab/23d0372/models/s1.1-32B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=32768, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=2, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, quantization_param_path=None, device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='outlines'), observability_config=ObservabilityConfig(otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=0, served_model_name=/home/cfiltlab/23d0372/models/s1.1-32B, num_scheduler_steps=1, chunked_prefill_enabled=False multi_step_stream_outputs=True, enable_prefix_caching=False, use_async_output_proc=True, use_cached_outputs=False, chat_template_text_format=string, mm_processor_kwargs=None, pooler_config=None)
+WARNING 01-29 01:30:49 multiproc_gpu_executor.py:56] Reducing Torch parallelism from 32 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.
+INFO 01-29 01:30:50 custom_cache_manager.py:17] Setting Triton cache manager to: vllm.triton_utils.custom_cache_manager:CustomCacheManager
+INFO 01-29 01:30:50 selector.py:135] Using Flash Attention backend.
+[1;36m(VllmWorkerProcess pid=2591355)[0;0m INFO 01-29 01:30:50 selector.py:135] Using Flash Attention backend.
+[1;36m(VllmWorkerProcess pid=2591355)[0;0m INFO 01-29 01:30:50 multiproc_worker_utils.py:215] Worker ready; awaiting tasks
+[1;36m(VllmWorkerProcess pid=2591355)[0;0m INFO 01-29 01:31:03 utils.py:961] Found nccl from library libnccl.so.2
+INFO 01-29 01:31:03 utils.py:961] Found nccl from library libnccl.so.2
+INFO 01-29 01:31:03 pynccl.py:69] vLLM is using nccl==2.21.5
+[1;36m(VllmWorkerProcess pid=2591355)[0;0m INFO 01-29 01:31:03 pynccl.py:69] vLLM is using nccl==2.21.5
+INFO 01-29 01:31:05 custom_all_reduce_utils.py:242] reading GPU P2P access cache from /home/cfiltlab/23d0372/.cache/vllm/gpu_p2p_access_cache_for_0,1.json
+[1;36m(VllmWorkerProcess pid=2591355)[0;0m INFO 01-29 01:31:05 custom_all_reduce_utils.py:242] reading GPU P2P access cache from /home/cfiltlab/23d0372/.cache/vllm/gpu_p2p_access_cache_for_0,1.json
+INFO 01-29 01:31:05 shm_broadcast.py:236] vLLM message queue communication handle: Handle(connect_ip='127.0.0.1', local_reader_ranks=[1], buffer=<vllm.distributed.device_communicators.shm_broadcast.ShmRingBuffer object at 0x7f1d58cae650>, local_subscribe_port=58037, remote_subscribe_port=None)
+INFO 01-29 01:31:05 model_runner.py:1072] Starting to load model /home/cfiltlab/23d0372/models/s1.1-32B...
+[1;36m(VllmWorkerProcess pid=2591355)[0;0m INFO 01-29 01:31:05 model_runner.py:1072] Starting to load model /home/cfiltlab/23d0372/models/s1.1-32B...
+INFO 01-29 01:33:33 model_runner.py:1077] Loading model weights took 30.7097 GB
+[1;36m(VllmWorkerProcess pid=2591355)[0;0m INFO 01-29 01:33:33 model_runner.py:1077] Loading model weights took 30.7097 GB
+[1;36m(VllmWorkerProcess pid=2591355)[0;0m INFO 01-29 01:33:47 worker.py:232] Memory profiling results: total_gpu_memory=79.14GiB initial_memory_usage=31.89GiB peak_torch_memory=34.51GiB memory_usage_post_profile=32.70GiB non_torch_memory=1.97GiB kv_cache_size=34.75GiB gpu_memory_utilization=0.90
+INFO 01-29 01:33:48 worker.py:232] Memory profiling results: total_gpu_memory=79.14GiB initial_memory_usage=31.89GiB peak_torch_memory=34.51GiB memory_usage_post_profile=32.70GiB non_torch_memory=1.97GiB kv_cache_size=34.74GiB gpu_memory_utilization=0.90
+INFO 01-29 01:33:49 distributed_gpu_executor.py:57] # GPU blocks: 17789, # CPU blocks: 2048
+INFO 01-29 01:33:49 distributed_gpu_executor.py:61] Maximum concurrency for 32768 tokens per request: 8.69x
+INFO 01-29 01:33:52 model_runner.py:1400] Capturing cudagraphs for decoding. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+[1;36m(VllmWorkerProcess pid=2591355)[0;0m INFO 01-29 01:33:52 model_runner.py:1400] Capturing cudagraphs for decoding. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI.
+INFO 01-29 01:33:52 model_runner.py:1404] If out-of-memory error occurs during cudagraph capture, consider decreasing `gpu_memory_utilization` or switching to eager mode. You can also reduce the `max_num_seqs` as needed to decrease memory usage.
+[1;36m(VllmWorkerProcess pid=2591355)[0;0m INFO 01-29 01:33:52 model_runner.py:1404] If out-of-memory error occurs during cudagraph capture, consider decreasing `gpu_memory_utilization` or switching to eager mode. You can also reduce the `max_num_seqs` as needed to decrease memory usage.
+[1;36m(VllmWorkerProcess pid=2591355)[0;0m INFO 01-29 01:34:19 custom_all_reduce.py:224] Registering 4515 cuda graph addresses
+INFO 01-29 01:34:19 custom_all_reduce.py:224] Registering 4515 cuda graph addresses
+INFO 01-29 01:34:19 model_runner.py:1518] Graph capturing finished in 27 secs, took 0.35 GiB
+[1;36m(VllmWorkerProcess pid=2591355)[0;0m INFO 01-29 01:34:19 model_runner.py:1518] Graph capturing finished in 27 secs, took 0.35 GiB
+With budget forcing:
+<|im_start|>system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>
+<|im_start|>user
+How many r in raspberry<|im_end|>
+<|im_start|>assistant
+<|im_start|>think
+Okay, let's see... The question is asking how many 'r's are in the word "raspberry." Hmm, I need to think carefully here. Let me try to spell out the word in my mind. R-A-S-P-B-E-R-R-Y. Wait, did I just spell it correctly? Let me double-check. Raspberry is a word that sometimes people misspell because of the multiple 'r's and the way it's pronounced.
+
+Let me break it down syllable by syllable. The word "raspberry" can be divided into syllables like this: rasp-ber-ry. Let's look at each part. The first part is "rasp," which starts with an 'r' and has an 'r' in the middle. Then "ber," which starts with a 'b' and has an 'r' at the end. Then "ry" which doesn't have any 'r's. So, let's count the 'r's as I go through each syllable.
+
+First syllable: "rasp" – that's R-A-S-P. So, the first letter is 'r', and then the fourth letter is 'p', so there's one 'r' here. Then the next syllable is "ber" – that's B-E-R. So, the last letter is 'r', adding another 'r'. Then the last syllable is "ry" – R-Y, which starts with an 'r', so that's another one. Wait, but when I spelled it out earlier, I had R-A-S-P-B-E-R-R-Y. Wait, that actually has four 'r's? Let me count again. R (first letter), then in "ber" there's an 'r' (so that's two), and then in the last syllable "ry" there's an 'r' again (three), and then the word ends with a 'y'. Wait, but when I spelled it as R-A-S-P-B-E-R-R-Y, that's actually two 'r's in the middle? Wait, maybe I misspelled it.
+
+Wait, hold on. Let me check. The correct spelling of raspberry is R-A-S-P-B-E-R-R-Y. So, yes, there are two 'r's in the middle. So, let's count all the 'r's. First letter: R (1), then in "ber" there's an R (2), and then "ry" starts with an R (3), but wait, no. Wait, if the spelling is R-A-S-P-B-E-R-R-Y, then the first 'r' is at the beginning, then the next letters are A-S-P-B-E, then two R's back-to-back, and then E-Y. Wait, no. Wait, maybe I'm mixing it up. Let me actually write it out step by step.
+
+R (first letter), A, S, P (so that's the first syllable, rasp), then B, E, double R (R-R), then E, Y. So, in that case, the spelling is R-A-S-P-B-E-R-R-E-Y? Wait, no. Wait, that can't be right. Wait, maybe I'm confused. Let me check again. The word is raspberry. Let's think of the pronunciation. It's rasp-berry. So, "rasp" and "berry." So, "rasp" is R-A-S-P, and "berry" is B-E-R-R-Y. So when combined, it's R-A-S-P-B-E-R-R-Y. Therefore, in the entire word, the 'r' letters are at the beginning, then in "berry" there are two more 'r's. Wait, but "berry" is B-E-R-R-Y, so that has two 'r's. So in total, the first 'r' in "rasp" and then two 'r's in "berry"? Wait, that would be three 'r's. But when I wrote it out as R-A-S-P-B-E-R-R-E-Y, that's actually five letters from B to E-Y, but "berry" is only B-E-R-R-Y, which is five letters. So combined, "rasp" (four letters) plus "berry" (five letters) makes a nine-letter word: R-A-S-P-B-E-R-R-Y. Yes, that's correct. So in "raspberry," there's an 'r' at the beginning, then in "berry" part, there are two more 'r's. So total 'r's would be three. Wait, but when I spelled it out, I saw R (1), then in "berry" B-E-R-R-Y, which has two more R's (positions 6 and 7). So total of three R's. But wait, maybe I'm missing one? Let me count again. 
+
+First letter: R. Second letter: A. Third: S. Fourth: P. Fifth: B. Sixth: E. Seventh: R. Eighth: R. Ninth: Y. So, letters 1, 7, and 8 are R's. So three R's in total. So the answer is three. But wait, maybe the question is a trick question or I'm missing something? Let me confirm. Let's type out raspberry in letters: R-A-S-P-B-E-R-R-Y. Yes, so R is at position 1, then the next R's are at positions 7 and 8. So three R's. So the answer is three. Hmm. But wait, sometimes in some words, like "occurrence" has two C's and two R's, but in this case, it's just three R's. Wait, is there a part of the word where there might be another R that I'm not seeing? Let me check each letter again.
+
+R (1) - A (2) - S (3) - P (4) - B (5) - E (6) - R (7) - R (8) - Y (9). So yes, three R's. So the answer should be three. But wait, the user is asking "How many r in raspberry"? Wait, they wrote "r" instead of "r's". Maybe they are counting the number of times the letter 'r' appears, regardless of case sensitivity. But in the word "raspberry," all letters are capitalized in the spelling, but since it's a title case (only the first letter capitalized), but in the question, they wrote "raspberry" in all lowercase. However, the spelling remains the same. The number of 'r's doesn't depend on capitalization. So, regardless, three 'r's. But wait, maybe the user made a mistake in the spelling of raspberry? For example, if they meant "rasberry" without the extra 'p', but the correct spelling includes a 'p' and two 'r's in the second part. Wait, if someone misspells raspberry as "rasberry," that would be R-A-S-B-E-R-R-Y, which has two 'r's. But the correct spelling is R-A-S-P-B-E-R-R-Y. So, unless the user misspelled it in the question, but they wrote "raspberry" correctly. Wait, let me check the original question again.
+
+The user wrote: "How many r in raspberry". Yes, spelled as "raspberry". So correct spelling. So the answer is three. But wait, maybe they are referring to the number of distinct 'r' sounds when pronounced? But the question says "how many r in raspberry," which refers to the letter count in the spelling, not the pronunciation. Because in the pronunciation, the 'r' sound might be rolled or something, but in terms of letters, it's three. So, I think the answer is three. However, sometimes people might think there are more because of the way it's pronounced, but in the actual spelling, there are three 'r's. Let me confirm with an actual count. Let me type raspberry here: R-A-S-P-B-E-R-R-Y. Now, count the R's: 1-R, 2-R, 3-R. Wait, no. Wait, when I look at each letter:
+
+1: R
+2: A
+3: S
+4: P
+5: B
+6: E
+7: R
+8: R
+9: Y
+
+So, three R's. So the answer is three. Therefore, I think the correct answer is three. But wait, maybe the user is from a different language background and is using a different alphabet where 'r' might be represented differently, but no, "raspberry" is an English word, and the question is written in English. So, the answer should be three. Hmm. But let me check once more. If I go letter by letter:
+
+R (1), A (2), S (3), P (4), B (5), E (6), R (7), R (8), Y (9). So positions 1, 7, and 8 are R's. So three R's. So the answer is three. Therefore, I think the correct answer is 3.
+
+**Final Answer**
+The number of 'r's in raspberry is \boxed{3}.
+Wait, but hold on. Wait, when I spelled it out earlier, I saw that the correct spelling is R-A-S-P-B-E-R-R-Y. So, let's count the letters again. Starting from the first letter:
+
+1. R (first 'r')
+2. A
+3. S
+4. P
+5. B
+6. E
+7. R (second 'r')
+8. R (third 'r')
+9. Y
+
+So, the 'r' letters are in positions 1, 7, and 8. Therefore, three 'r's. So, the answer is three. But wait, maybe some people might think that "raspberry" has four 'r's if they miscount or misread the spelling. But no, as per the correct spelling, there are three. So, I think the answer is three. Therefore, the final answer is \boxed{3}.
+<|im_start|>answer
+Answer: To determine how many 'r's are in the word "raspberry," we can break it down step by step:
+
+1. **Spelling of Raspberry**: The correct spelling is R-A-S-P-B-E-R-R-Y.
+2. **Letter Count**: We count each occurrence of the letter 'r':
+   - First letter: R (1st 'r')
+   - Next letters: A, S, P, B, E (no 'r's)
+   - Following letters: R (2nd 'r'), R (3rd 'r')
+   - Last letter: Y (no 'r')
+
+By counting each 'r' in the spelling, we find there are three 'r's in total.
+
+**Final Answer**
+The number of 'r's in raspberry is \boxed{3}.
