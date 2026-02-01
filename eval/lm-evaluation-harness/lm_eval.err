@@ -1,33 +1,222 @@
 /home/cfiltlab/23d0372/miniconda3/envs/llm-env/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
   warnings.warn(
-2026-01-29:02:41:13,618 INFO     [__main__.py:291] Verbosity set to INFO
-2026-01-29:02:41:21,145 INFO     [__init__.py:464] The tag pawsx is already registered as a group, this tag will not be registered. This may affect tasks you want to call.
-2026-01-29:02:41:29,007 INFO     [__main__.py:388] Selected Tasks: ['aime24_figures', 'aime24_nofigures']
-2026-01-29:02:41:29,065 INFO     [evaluator.py:161] Setting random seed to 0 | Setting numpy seed to 1234 | Setting torch manual seed to 1234
-2026-01-29:02:41:29,065 WARNING  [evaluator.py:172] generation_kwargs specified through cli, these settings will update set parameters in yaml tasks. Ensure 'do_sample=True' for non-greedy decoding!
-2026-01-29:02:41:29,065 INFO     [evaluator.py:198] Initializing dummy model, with arguments: {}
+2026-02-01:03:52:57,456 INFO     [__main__.py:291] Verbosity set to INFO
+2026-02-01:03:53:12,259 INFO     [__init__.py:464] The tag pawsx is already registered as a group, this tag will not be registered. This may affect tasks you want to call.
+2026-02-01:03:53:26,603 INFO     [__main__.py:388] Selected Tasks: ['aime24_figures', 'aime24_nofigures']
+2026-02-01:03:53:26,667 INFO     [evaluator.py:161] Setting random seed to 0 | Setting numpy seed to 1234 | Setting torch manual seed to 1234
+2026-02-01:03:53:26,667 WARNING  [evaluator.py:172] generation_kwargs specified through cli, these settings will update set parameters in yaml tasks. Ensure 'do_sample=True' for non-greedy decoding!
+2026-02-01:03:53:26,667 INFO     [evaluator.py:198] Initializing vllm model, with arguments: {'pretrained': '/home/cfiltlab/23d0372/.cache/huggingface/hub/models--simplescaling--s1.1-32B/snapshots/7b641db5bccde475f38ab3ee8345b4521ab12d64', 'tokenizer': '/home/cfiltlab/23d0372/.cache/huggingface/hub/models--simplescaling--s1.1-32B/snapshots/7b641db5bccde475f38ab3ee8345b4521ab12d64', 'dtype': 'bfloat16', 'tensor_parallel_size': 4}
+Loading safetensors checkpoint shards:   0% Completed | 0/29 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:   3% Completed | 1/29 [00:05<02:31,  5.42s/it]
+Loading safetensors checkpoint shards:   7% Completed | 2/29 [00:10<02:28,  5.50s/it]
+Loading safetensors checkpoint shards:  10% Completed | 3/29 [00:15<02:12,  5.08s/it]
+Loading safetensors checkpoint shards:  14% Completed | 4/29 [00:18<01:43,  4.16s/it]
+Loading safetensors checkpoint shards:  17% Completed | 5/29 [00:20<01:26,  3.61s/it]
+Loading safetensors checkpoint shards:  21% Completed | 6/29 [00:25<01:32,  4.01s/it]
+Loading safetensors checkpoint shards:  24% Completed | 7/29 [00:31<01:44,  4.74s/it]
+Loading safetensors checkpoint shards:  28% Completed | 8/29 [00:36<01:35,  4.53s/it]
+Loading safetensors checkpoint shards:  31% Completed | 9/29 [00:42<01:40,  5.04s/it]
+Loading safetensors checkpoint shards:  34% Completed | 10/29 [00:48<01:45,  5.54s/it]
+Loading safetensors checkpoint shards:  38% Completed | 11/29 [00:55<01:44,  5.82s/it]
+Loading safetensors checkpoint shards:  41% Completed | 12/29 [01:02<01:47,  6.30s/it]
+Loading safetensors checkpoint shards:  45% Completed | 13/29 [01:08<01:37,  6.07s/it]
+Loading safetensors checkpoint shards:  48% Completed | 14/29 [01:15<01:36,  6.42s/it]
+Loading safetensors checkpoint shards:  52% Completed | 15/29 [01:21<01:28,  6.32s/it]
+Loading safetensors checkpoint shards:  55% Completed | 16/29 [01:27<01:18,  6.07s/it]
+Loading safetensors checkpoint shards:  59% Completed | 17/29 [01:34<01:17,  6.43s/it]
+Loading safetensors checkpoint shards:  62% Completed | 18/29 [01:39<01:05,  5.93s/it]
+Loading safetensors checkpoint shards:  66% Completed | 19/29 [01:47<01:05,  6.59s/it]
+Loading safetensors checkpoint shards:  69% Completed | 20/29 [01:53<00:58,  6.46s/it]
+Loading safetensors checkpoint shards:  72% Completed | 21/29 [02:01<00:54,  6.83s/it]
+Loading safetensors checkpoint shards:  76% Completed | 22/29 [02:07<00:46,  6.61s/it]
+Loading safetensors checkpoint shards:  79% Completed | 23/29 [02:12<00:37,  6.17s/it]
+Loading safetensors checkpoint shards:  83% Completed | 24/29 [02:17<00:29,  5.89s/it]
+Loading safetensors checkpoint shards:  86% Completed | 25/29 [02:23<00:23,  5.92s/it]
+Loading safetensors checkpoint shards:  90% Completed | 26/29 [02:30<00:18,  6.28s/it]
+Loading safetensors checkpoint shards:  93% Completed | 27/29 [02:38<00:13,  6.66s/it]
+Loading safetensors checkpoint shards:  97% Completed | 28/29 [02:43<00:06,  6.12s/it]
+Loading safetensors checkpoint shards: 100% Completed | 29/29 [02:50<00:00,  6.63s/it]
+Loading safetensors checkpoint shards: 100% Completed | 29/29 [02:50<00:00,  5.90s/it]
+
 Using the latest cached version of the dataset since simplescaling/aime24_figures couldn't be found on the Hugging Face Hub (offline mode is enabled).
-2026-01-29:02:41:29,076 WARNING  [load.py:1442] Using the latest cached version of the dataset since simplescaling/aime24_figures couldn't be found on the Hugging Face Hub (offline mode is enabled).
-Found the latest cached dataset configuration 'default' at /home/cfiltlab/23d0372/.cache/huggingface/datasets/simplescaling___aime24_figures/default/0.0.0/ba16fd97dd9adf50c55e4f55959e8539da401e01 (last modified on Thu Jan 29 02:39:42 2026).
-2026-01-29:02:41:29,080 WARNING  [cache.py:94] Found the latest cached dataset configuration 'default' at /home/cfiltlab/23d0372/.cache/huggingface/datasets/simplescaling___aime24_figures/default/0.0.0/ba16fd97dd9adf50c55e4f55959e8539da401e01 (last modified on Thu Jan 29 02:39:42 2026).
-2026-01-29:02:41:30,156 WARNING  [task.py:338] [Task: aime24_figures] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
-Map:   0%|          | 0/30 [00:00<?, ? examples/s]Map: 100%|██████████| 30/30 [00:00<00:00, 89.47 examples/s]Map: 100%|██████████| 30/30 [00:00<00:00, 88.38 examples/s]
-2026-01-29:02:41:30,504 WARNING  [task.py:338] [Task: aime24_figures] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+2026-02-01:03:57:32,561 WARNING  [load.py:1442] Using the latest cached version of the dataset since simplescaling/aime24_figures couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /home/cfiltlab/23d0372/.cache/huggingface/datasets/simplescaling___aime24_figures/default/0.0.0/ba16fd97dd9adf50c55e4f55959e8539da401e01 (last modified on Thu Jan 29 02:41:30 2026).
+2026-02-01:03:57:32,575 WARNING  [cache.py:94] Found the latest cached dataset configuration 'default' at /home/cfiltlab/23d0372/.cache/huggingface/datasets/simplescaling___aime24_figures/default/0.0.0/ba16fd97dd9adf50c55e4f55959e8539da401e01 (last modified on Thu Jan 29 02:41:30 2026).
+2026-02-01:03:57:34,053 WARNING  [task.py:338] [Task: aime24_figures] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+2026-02-01:03:57:34,085 WARNING  [task.py:338] [Task: aime24_figures] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
 Using the latest cached version of the dataset since simplescaling/aime24_nofigures couldn't be found on the Hugging Face Hub (offline mode is enabled).
-2026-01-29:02:41:30,524 WARNING  [load.py:1442] Using the latest cached version of the dataset since simplescaling/aime24_nofigures couldn't be found on the Hugging Face Hub (offline mode is enabled).
-Found the latest cached dataset configuration 'default' at /home/cfiltlab/23d0372/.cache/huggingface/datasets/simplescaling___aime24_nofigures/default/0.0.0/0d2b1ca651bd2429e8da466b6e0e2c400d487808 (last modified on Thu Jan 29 02:41:18 2026).
-2026-01-29:02:41:30,536 WARNING  [cache.py:94] Found the latest cached dataset configuration 'default' at /home/cfiltlab/23d0372/.cache/huggingface/datasets/simplescaling___aime24_nofigures/default/0.0.0/0d2b1ca651bd2429e8da466b6e0e2c400d487808 (last modified on Thu Jan 29 02:41:18 2026).
-2026-01-29:02:41:30,567 WARNING  [task.py:338] [Task: aime24_nofigures] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
-Map:   0%|          | 0/30 [00:00<?, ? examples/s]Map: 100%|██████████| 30/30 [00:00<00:00, 1562.14 examples/s]
-2026-01-29:02:41:30,588 WARNING  [task.py:338] [Task: aime24_nofigures] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
-2026-01-29:02:41:30,594 INFO     [evaluator.py:279] Setting fewshot random generator seed to 1234
-2026-01-29:02:41:30,595 INFO     [evaluator.py:279] Setting fewshot random generator seed to 1234
-2026-01-29:02:41:30,602 INFO     [task.py:430] Building contexts for aime24_nofigures on rank 0...
-  0%|          | 0/30 [00:00<?, ?it/s]100%|██████████| 30/30 [00:00<00:00, 87320.69it/s]
-2026-01-29:02:41:30,606 INFO     [task.py:430] Building contexts for aime24_figures on rank 0...
-  0%|          | 0/30 [00:00<?, ?it/s]100%|██████████| 30/30 [00:00<00:00, 96494.72it/s]
-2026-01-29:02:41:30,609 INFO     [evaluator.py:495] Running generate_until requests
-  0%|          | 0/60 [00:00<?, ?it/s]100%|██████████| 60/60 [00:00<00:00, 1700393.51it/s]
-2026-01-29:02:41:58,861 INFO     [evaluation_tracker.py:207] Saving results aggregated
-2026-01-29:02:41:58,878 INFO     [evaluation_tracker.py:291] Saving per-sample results for: aime24_figures
-2026-01-29:02:41:58,895 INFO     [evaluation_tracker.py:291] Saving per-sample results for: aime24_nofigures
+2026-02-01:03:57:34,193 WARNING  [load.py:1442] Using the latest cached version of the dataset since simplescaling/aime24_nofigures couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /home/cfiltlab/23d0372/.cache/huggingface/datasets/simplescaling___aime24_nofigures/default/0.0.0/0d2b1ca651bd2429e8da466b6e0e2c400d487808 (last modified on Thu Jan 29 02:41:30 2026).
+2026-02-01:03:57:34,207 WARNING  [cache.py:94] Found the latest cached dataset configuration 'default' at /home/cfiltlab/23d0372/.cache/huggingface/datasets/simplescaling___aime24_nofigures/default/0.0.0/0d2b1ca651bd2429e8da466b6e0e2c400d487808 (last modified on Thu Jan 29 02:41:30 2026).
+2026-02-01:03:57:34,231 WARNING  [task.py:338] [Task: aime24_nofigures] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+2026-02-01:03:57:34,259 WARNING  [task.py:338] [Task: aime24_nofigures] has_training_docs and has_validation_docs are False, using test_docs as fewshot_docs but this is not recommended.
+2026-02-01:03:57:34,287 INFO     [evaluator.py:279] Setting fewshot random generator seed to 1234
+2026-02-01:03:57:34,287 INFO     [evaluator.py:279] Setting fewshot random generator seed to 1234
+2026-02-01:03:57:34,326 INFO     [task.py:430] Building contexts for aime24_nofigures on rank 0...
+  0%|          | 0/30 [00:00<?, ?it/s]100%|██████████| 30/30 [00:00<00:00, 2351.02it/s]
+2026-02-01:03:57:34,354 INFO     [task.py:430] Building contexts for aime24_figures on rank 0...
+  0%|          | 0/30 [00:00<?, ?it/s]100%|██████████| 30/30 [00:00<00:00, 22590.51it/s]
+2026-02-01:03:57:34,359 INFO     [evaluator.py:495] Running generate_until requests
+Running generate_until requests:   0%|          | 0/60 [00:00<?, ?it/s]
+Processed prompts:   0%|          | 0/60 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][A
+Processed prompts:   2%|▏         | 1/60 [00:59<58:38, 59.63s/it, est. speed input: 2.60 toks/s, output: 39.07 toks/s][A
+Processed prompts:   3%|▎         | 2/60 [01:01<24:48, 25.67s/it, est. speed input: 5.18 toks/s, output: 76.80 toks/s][A
+Processed prompts:   5%|▌         | 3/60 [01:03<14:02, 14.79s/it, est. speed input: 7.78 toks/s, output: 113.40 toks/s][A
+Processed prompts:   7%|▋         | 4/60 [01:08<10:14, 10.98s/it, est. speed input: 8.34 toks/s, output: 143.42 toks/s][A
+Processed prompts:   8%|▊         | 5/60 [01:23<11:31, 12.57s/it, est. speed input: 8.88 toks/s, output: 154.67 toks/s][A
+Processed prompts:  12%|█▏        | 7/60 [01:25<05:48,  6.57s/it, est. speed input: 11.56 toks/s, output: 226.33 toks/s][A
+Processed prompts:  13%|█▎        | 8/60 [01:26<04:26,  5.12s/it, est. speed input: 13.37 toks/s, output: 260.83 toks/s][A
+Processed prompts:  15%|█▌        | 9/60 [01:29<03:52,  4.57s/it, est. speed input: 14.19 toks/s, output: 289.07 toks/s][A
+Processed prompts:  17%|█▋        | 10/60 [01:30<02:49,  3.39s/it, est. speed input: 15.85 toks/s, output: 325.05 toks/s][A
+Processed prompts:  18%|█▊        | 11/60 [01:36<03:31,  4.32s/it, est. speed input: 16.10 toks/s, output: 339.75 toks/s][A
+Processed prompts:  20%|██        | 12/60 [01:46<04:38,  5.80s/it, est. speed input: 16.02 toks/s, output: 346.30 toks/s][A
+Processed prompts:  22%|██▏       | 13/60 [01:57<05:46,  7.37s/it, est. speed input: 15.28 toks/s, output: 349.70 toks/s][A
+Processed prompts:  23%|██▎       | 14/60 [02:06<06:06,  7.96s/it, est. speed input: 15.28 toks/s, output: 359.94 toks/s][A
+Processed prompts:  25%|██▌       | 15/60 [02:14<05:59,  7.99s/it, est. speed input: 16.19 toks/s, output: 374.36 toks/s][A
+Processed prompts:  27%|██▋       | 16/60 [02:28<07:07,  9.71s/it, est. speed input: 15.56 toks/s, output: 375.24 toks/s][A
+Processed prompts:  28%|██▊       | 17/60 [02:29<05:00,  6.99s/it, est. speed input: 16.03 toks/s, output: 409.27 toks/s][A
+Processed prompts:  30%|███       | 18/60 [02:33<04:19,  6.18s/it, est. speed input: 16.28 toks/s, output: 433.36 toks/s][A
+Processed prompts:  32%|███▏      | 19/60 [03:02<09:00, 13.19s/it, est. speed input: 14.99 toks/s, output: 398.01 toks/s][A
+Processed prompts:  33%|███▎      | 20/60 [03:26<10:47, 16.19s/it, est. speed input: 13.75 toks/s, output: 387.40 toks/s][A
+Processed prompts:  35%|███▌      | 21/60 [03:34<09:03, 13.93s/it, est. speed input: 13.57 toks/s, output: 405.85 toks/s][A
+Processed prompts:  37%|███▋      | 22/60 [04:25<15:53, 25.08s/it, est. speed input: 11.45 toks/s, output: 359.97 toks/s][A
+Processed prompts:  38%|███▊      | 23/60 [04:30<11:38, 18.89s/it, est. speed input: 11.62 toks/s, output: 386.08 toks/s][A
+Processed prompts:  40%|████      | 24/60 [04:51<11:45, 19.60s/it, est. speed input: 11.21 toks/s, output: 389.19 toks/s][A
+Processed prompts:  42%|████▏     | 25/60 [04:54<08:30, 14.59s/it, est. speed input: 11.68 toks/s, output: 416.52 toks/s][A
+Processed prompts:  43%|████▎     | 26/60 [05:01<07:00, 12.37s/it, est. speed input: 12.00 toks/s, output: 437.53 toks/s][A
+Processed prompts:  45%|████▌     | 27/60 [05:18<07:36, 13.85s/it, est. speed input: 11.76 toks/s, output: 444.26 toks/s][A
+Processed prompts:  47%|████▋     | 28/60 [06:18<14:44, 27.65s/it, est. speed input: 10.12 toks/s, output: 403.16 toks/s][A
+Processed prompts:  48%|████▊     | 29/60 [06:42<13:36, 26.35s/it, est. speed input: 9.79 toks/s, output: 408.43 toks/s] [A
+Processed prompts:  50%|█████     | 30/60 [07:07<13:02, 26.10s/it, est. speed input: 9.42 toks/s, output: 412.26 toks/s][A
+Processed prompts:  52%|█████▏    | 31/60 [07:34<12:46, 26.42s/it, est. speed input: 9.52 toks/s, output: 415.38 toks/s][A
+Processed prompts:  53%|█████▎    | 32/60 [07:35<08:47, 18.83s/it, est. speed input: 9.68 toks/s, output: 442.12 toks/s][A
+Processed prompts:  55%|█████▌    | 33/60 [08:20<11:54, 26.45s/it, est. speed input: 9.06 toks/s, output: 430.23 toks/s][A
+Processed prompts:  57%|█████▋    | 34/60 [08:43<11:03, 25.54s/it, est. speed input: 9.46 toks/s, output: 437.92 toks/s][A
+Processed prompts:  58%|█████▊    | 35/60 [09:21<12:07, 29.11s/it, est. speed input: 9.01 toks/s, output: 435.24 toks/s][A
+Processed prompts:  60%|██████    | 36/60 [09:31<09:24, 23.54s/it, est. speed input: 9.04 toks/s, output: 453.68 toks/s][A
+Processed prompts:  62%|██████▏   | 37/60 [09:40<07:18, 19.06s/it, est. speed input: 9.11 toks/s, output: 473.32 toks/s][A
+Processed prompts:  63%|██████▎   | 38/60 [10:04<07:36, 20.77s/it, est. speed input: 8.89 toks/s, output: 480.15 toks/s][A
+Processed prompts:  65%|██████▌   | 39/60 [10:21<06:52, 19.62s/it, est. speed input: 9.01 toks/s, output: 493.14 toks/s][A
+Processed prompts:  67%|██████▋   | 40/60 [11:03<08:44, 26.20s/it, est. speed input: 8.61 toks/s, output: 488.06 toks/s][A
+Processed prompts:  68%|██████▊   | 41/60 [11:28<08:09, 25.79s/it, est. speed input: 8.46 toks/s, output: 496.13 toks/s][A
+Processed prompts:  70%|███████   | 42/60 [11:53<07:39, 25.53s/it, est. speed input: 8.49 toks/s, output: 504.32 toks/s][A
+Processed prompts:  72%|███████▏  | 43/60 [12:56<10:26, 36.88s/it, est. speed input: 7.91 toks/s, output: 488.43 toks/s][A
+Processed prompts:  73%|███████▎  | 44/60 [13:33<09:49, 36.84s/it, est. speed input: 7.81 toks/s, output: 491.48 toks/s][A
+Processed prompts:  75%|███████▌  | 45/60 [14:01<08:33, 34.23s/it, est. speed input: 7.68 toks/s, output: 500.07 toks/s][A
+Processed prompts:  77%|███████▋  | 46/60 [14:18<06:48, 29.19s/it, est. speed input: 7.66 toks/s, output: 514.89 toks/s][A
+Processed prompts:  78%|███████▊  | 47/60 [15:46<10:05, 46.59s/it, est. speed input: 7.08 toks/s, output: 492.20 toks/s][A
+Processed prompts:  80%|████████  | 48/60 [16:04<07:36, 38.04s/it, est. speed input: 7.09 toks/s, output: 507.66 toks/s][A
+Processed prompts:  82%|████████▏ | 49/60 [16:11<05:16, 28.77s/it, est. speed input: 7.15 toks/s, output: 528.61 toks/s][A
+Processed prompts:  83%|████████▎ | 50/60 [16:45<05:04, 30.42s/it, est. speed input: 7.03 toks/s, output: 535.23 toks/s][A
+Processed prompts:  85%|████████▌ | 51/60 [18:03<06:43, 44.80s/it, est. speed input: 6.69 toks/s, output: 521.11 toks/s][A
+Processed prompts:  87%|████████▋ | 52/60 [19:15<07:03, 52.94s/it, est. speed input: 6.46 toks/s, output: 513.20 toks/s][A
+Processed prompts:  88%|████████▊ | 53/60 [21:59<10:03, 86.25s/it, est. speed input: 5.95 toks/s, output: 473.86 toks/s][AProcessed prompts: 100%|██████████| 60/60 [21:59<00:00, 22.00s/it, est. speed input: 6.76 toks/s, output: 644.84 toks/s]
+
+Processed prompts:   0%|          | 0/52 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][A
+Processed prompts:   2%|▏         | 1/52 [00:58<49:53, 58.70s/it, est. speed input: 125.89 toks/s, output: 1.26 toks/s][A
+Processed prompts:   4%|▍         | 2/52 [00:58<20:17, 24.35s/it, est. speed input: 403.94 toks/s, output: 2.59 toks/s][A
+Processed prompts:   6%|▌         | 3/52 [01:00<11:21, 13.91s/it, est. speed input: 750.51 toks/s, output: 4.25 toks/s][A
+Processed prompts:   8%|▊         | 4/52 [01:02<07:15,  9.08s/it, est. speed input: 784.47 toks/s, output: 6.26 toks/s][A
+Processed prompts:  10%|▉         | 5/52 [01:03<04:54,  6.26s/it, est. speed input: 1079.54 toks/s, output: 8.55 toks/s][A
+Processed prompts:  12%|█▏        | 6/52 [01:04<03:32,  4.62s/it, est. speed input: 1243.19 toks/s, output: 11.09 toks/s][A
+Processed prompts:  13%|█▎        | 7/52 [01:05<02:26,  3.25s/it, est. speed input: 1385.98 toks/s, output: 13.83 toks/s][A
+Processed prompts:  15%|█▌        | 8/52 [01:05<01:39,  2.26s/it, est. speed input: 1436.60 toks/s, output: 16.66 toks/s][A
+Processed prompts:  17%|█▋        | 9/52 [01:05<01:08,  1.60s/it, est. speed input: 1490.01 toks/s, output: 19.53 toks/s][A
+Processed prompts:  19%|█▉        | 10/52 [01:05<00:51,  1.22s/it, est. speed input: 1689.54 toks/s, output: 22.42 toks/s][A
+Processed prompts:  21%|██        | 11/52 [01:06<00:45,  1.12s/it, est. speed input: 1942.97 toks/s, output: 25.36 toks/s][A
+Processed prompts:  25%|██▌       | 13/52 [01:07<00:29,  1.34it/s, est. speed input: 2191.09 toks/s, output: 31.78 toks/s][A
+Processed prompts:  29%|██▉       | 15/52 [01:08<00:22,  1.62it/s, est. speed input: 2281.53 toks/s, output: 38.45 toks/s][A
+Processed prompts:  31%|███       | 16/52 [01:08<00:18,  1.92it/s, est. speed input: 2324.00 toks/s, output: 42.06 toks/s][A
+Processed prompts:  35%|███▍      | 18/52 [01:08<00:12,  2.80it/s, est. speed input: 2626.92 toks/s, output: 49.39 toks/s][A
+Processed prompts:  37%|███▋      | 19/52 [01:10<00:22,  1.45it/s, est. speed input: 2737.02 toks/s, output: 52.28 toks/s][A
+Processed prompts:  38%|███▊      | 20/52 [01:10<00:19,  1.68it/s, est. speed input: 2860.10 toks/s, output: 56.34 toks/s][A
+Processed prompts:  40%|████      | 21/52 [01:11<00:16,  1.93it/s, est. speed input: 3052.49 toks/s, output: 60.45 toks/s][A
+Processed prompts:  44%|████▍     | 23/52 [01:12<00:18,  1.56it/s, est. speed input: 3062.97 toks/s, output: 68.16 toks/s][A
+Processed prompts:  46%|████▌     | 24/52 [01:14<00:26,  1.04it/s, est. speed input: 3361.33 toks/s, output: 71.62 toks/s][A
+Processed prompts:  48%|████▊     | 25/52 [01:16<00:28,  1.07s/it, est. speed input: 3626.06 toks/s, output: 75.94 toks/s][A
+Processed prompts:  52%|█████▏    | 27/52 [01:16<00:19,  1.27it/s, est. speed input: 3722.81 toks/s, output: 86.61 toks/s][A
+Processed prompts:  54%|█████▍    | 28/52 [01:18<00:21,  1.14it/s, est. speed input: 3786.27 toks/s, output: 91.42 toks/s][A
+Processed prompts:  56%|█████▌    | 29/52 [01:18<00:17,  1.28it/s, est. speed input: 3927.45 toks/s, output: 97.09 toks/s][A
+Processed prompts:  58%|█████▊    | 30/52 [01:18<00:14,  1.54it/s, est. speed input: 4054.02 toks/s, output: 103.04 toks/s][A
+Processed prompts:  60%|█████▉    | 31/52 [01:20<00:20,  1.02it/s, est. speed input: 4014.12 toks/s, output: 107.39 toks/s][A
+Processed prompts:  62%|██████▏   | 32/52 [01:21<00:15,  1.27it/s, est. speed input: 4033.86 toks/s, output: 113.81 toks/s][A
+Processed prompts:  63%|██████▎   | 33/52 [01:21<00:15,  1.23it/s, est. speed input: 4096.67 toks/s, output: 119.59 toks/s][A
+Processed prompts:  65%|██████▌   | 34/52 [01:22<00:12,  1.44it/s, est. speed input: 4333.69 toks/s, output: 126.08 toks/s][A
+Processed prompts:  67%|██████▋   | 35/52 [01:22<00:09,  1.86it/s, est. speed input: 4437.20 toks/s, output: 132.95 toks/s][A
+Processed prompts:  69%|██████▉   | 36/52 [01:23<00:08,  1.78it/s, est. speed input: 4543.94 toks/s, output: 139.21 toks/s][A
+Processed prompts:  71%|███████   | 37/52 [01:24<00:13,  1.13it/s, est. speed input: 4533.75 toks/s, output: 144.13 toks/s][A
+Processed prompts:  73%|███████▎  | 38/52 [01:26<00:14,  1.02s/it, est. speed input: 4564.23 toks/s, output: 149.78 toks/s][A
+Processed prompts:  75%|███████▌  | 39/52 [01:27<00:13,  1.05s/it, est. speed input: 4709.21 toks/s, output: 155.99 toks/s][A
+Processed prompts:  77%|███████▋  | 40/52 [01:31<00:22,  1.90s/it, est. speed input: 4673.28 toks/s, output: 158.25 toks/s][A
+Processed prompts:  79%|███████▉  | 41/52 [01:32<00:19,  1.77s/it, est. speed input: 4653.96 toks/s, output: 164.93 toks/s][A
+Processed prompts:  81%|████████  | 42/52 [01:37<00:26,  2.64s/it, est. speed input: 4504.07 toks/s, output: 167.04 toks/s][A
+Processed prompts:  83%|████████▎ | 43/52 [01:41<00:28,  3.12s/it, est. speed input: 4546.97 toks/s, output: 170.75 toks/s][A
+Processed prompts:  85%|████████▍ | 44/52 [01:42<00:19,  2.46s/it, est. speed input: 4540.41 toks/s, output: 180.12 toks/s][A
+Processed prompts:  87%|████████▋ | 45/52 [01:47<00:21,  3.14s/it, est. speed input: 4564.88 toks/s, output: 183.76 toks/s][A
+Processed prompts:  88%|████████▊ | 46/52 [01:51<00:20,  3.46s/it, est. speed input: 4529.54 toks/s, output: 188.99 toks/s][A
+Processed prompts:  90%|█████████ | 47/52 [01:54<00:16,  3.31s/it, est. speed input: 4458.32 toks/s, output: 196.62 toks/s][A
+Processed prompts:  92%|█████████▏| 48/52 [01:55<00:11,  2.80s/it, est. speed input: 4427.18 toks/s, output: 206.69 toks/s][A
+Processed prompts:  94%|█████████▍| 49/52 [02:10<00:19,  6.47s/it, est. speed input: 4101.47 toks/s, output: 197.36 toks/s][A
+Processed prompts:  96%|█████████▌| 50/52 [02:38<00:25, 12.85s/it, est. speed input: 3514.79 toks/s, output: 179.56 toks/s][A
+Processed prompts:  98%|█████████▊| 51/52 [04:40<00:45, 45.45s/it, est. speed input: 2086.19 toks/s, output: 122.95 toks/s][A
+Processed prompts: 100%|██████████| 52/52 [04:49<00:00, 34.56s/it, est. speed input: 2075.28 toks/s, output: 140.50 toks/s][AProcessed prompts: 100%|██████████| 52/52 [04:49<00:00,  5.57s/it, est. speed input: 2075.28 toks/s, output: 140.50 toks/s]
+
+Processed prompts:   0%|          | 0/60 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s][A
+Processed prompts:   2%|▏         | 1/60 [01:18<1:17:03, 78.37s/it, est. speed input: 412.66 toks/s, output: 0.20 toks/s][A
+Processed prompts:   3%|▎         | 2/60 [01:21<32:56, 34.08s/it, est. speed input: 795.09 toks/s, output: 0.63 toks/s]  [A
+Processed prompts:   5%|▌         | 3/60 [01:32<22:34, 23.76s/it, est. speed input: 1047.98 toks/s, output: 2.03 toks/s][A
+Processed prompts:   7%|▋         | 4/60 [01:35<14:22, 15.39s/it, est. speed input: 1358.50 toks/s, output: 3.56 toks/s][A
+Processed prompts:   8%|▊         | 5/60 [01:43<11:47, 12.87s/it, est. speed input: 1561.51 toks/s, output: 6.05 toks/s][A
+Processed prompts:  10%|█         | 6/60 [01:46<08:28,  9.42s/it, est. speed input: 1825.98 toks/s, output: 9.02 toks/s][A
+Processed prompts:  12%|█▏        | 7/60 [01:47<05:47,  6.55s/it, est. speed input: 2117.23 toks/s, output: 12.15 toks/s][A
+Processed prompts:  13%|█▎        | 8/60 [01:47<03:56,  4.55s/it, est. speed input: 2413.31 toks/s, output: 15.34 toks/s][A
+Processed prompts:  15%|█▌        | 9/60 [01:47<02:41,  3.17s/it, est. speed input: 2497.75 toks/s, output: 18.55 toks/s][A
+Processed prompts:  17%|█▋        | 10/60 [01:48<02:03,  2.47s/it, est. speed input: 2743.77 toks/s, output: 21.72 toks/s][A
+Processed prompts:  18%|█▊        | 11/60 [01:48<01:26,  1.77s/it, est. speed input: 2783.89 toks/s, output: 25.03 toks/s][A
+Processed prompts:  20%|██        | 12/60 [01:49<01:02,  1.31s/it, est. speed input: 2990.91 toks/s, output: 28.35 toks/s][A
+Processed prompts:  22%|██▏       | 13/60 [01:49<00:45,  1.03it/s, est. speed input: 3021.19 toks/s, output: 31.69 toks/s][A
+Processed prompts:  23%|██▎       | 14/60 [01:49<00:40,  1.15it/s, est. speed input: 3058.19 toks/s, output: 34.99 toks/s][A
+Processed prompts:  25%|██▌       | 15/60 [01:51<00:51,  1.13s/it, est. speed input: 3205.29 toks/s, output: 38.13 toks/s][A
+Processed prompts:  27%|██▋       | 16/60 [01:51<00:37,  1.17it/s, est. speed input: 3488.93 toks/s, output: 41.78 toks/s][A
+Processed prompts:  28%|██▊       | 17/60 [01:52<00:29,  1.46it/s, est. speed input: 3710.54 toks/s, output: 45.44 toks/s][A
+Processed prompts:  30%|███       | 18/60 [01:52<00:28,  1.47it/s, est. speed input: 3741.13 toks/s, output: 49.04 toks/s][A
+Processed prompts:  32%|███▏      | 19/60 [01:52<00:22,  1.83it/s, est. speed input: 3758.35 toks/s, output: 52.84 toks/s][A
+Processed prompts:  37%|███▋      | 22/60 [01:54<00:19,  1.93it/s, est. speed input: 4050.61 toks/s, output: 64.01 toks/s][A
+Processed prompts:  38%|███▊      | 23/60 [01:55<00:22,  1.62it/s, est. speed input: 4131.95 toks/s, output: 67.75 toks/s][A
+Processed prompts:  43%|████▎     | 26/60 [01:55<00:12,  2.67it/s, est. speed input: 4521.58 toks/s, output: 80.46 toks/s][A
+Processed prompts:  45%|████▌     | 27/60 [01:56<00:11,  2.83it/s, est. speed input: 4654.58 toks/s, output: 84.66 toks/s][A
+Processed prompts:  47%|████▋     | 28/60 [01:56<00:10,  3.08it/s, est. speed input: 4804.98 toks/s, output: 88.92 toks/s][A
+Processed prompts:  48%|████▊     | 29/60 [01:56<00:09,  3.23it/s, est. speed input: 4842.87 toks/s, output: 93.17 toks/s][A
+Processed prompts:  50%|█████     | 30/60 [01:56<00:10,  2.97it/s, est. speed input: 4864.23 toks/s, output: 97.36 toks/s][A
+Processed prompts:  52%|█████▏    | 31/60 [01:57<00:12,  2.37it/s, est. speed input: 4900.20 toks/s, output: 100.27 toks/s][A
+Processed prompts:  53%|█████▎    | 32/60 [01:58<00:13,  2.09it/s, est. speed input: 4999.68 toks/s, output: 104.48 toks/s][A
+Processed prompts:  57%|█████▋    | 34/60 [01:58<00:07,  3.27it/s, est. speed input: 5214.20 toks/s, output: 113.70 toks/s][A
+Processed prompts:  58%|█████▊    | 35/60 [01:58<00:08,  2.94it/s, est. speed input: 5277.21 toks/s, output: 118.11 toks/s][A
+Processed prompts:  62%|██████▏   | 37/60 [01:59<00:06,  3.52it/s, est. speed input: 5480.95 toks/s, output: 127.45 toks/s][A
+Processed prompts:  65%|██████▌   | 39/60 [01:59<00:04,  4.42it/s, est. speed input: 5682.54 toks/s, output: 137.04 toks/s][A
+Processed prompts:  68%|██████▊   | 41/60 [01:59<00:04,  4.73it/s, est. speed input: 5765.77 toks/s, output: 146.57 toks/s][A
+Processed prompts:  72%|███████▏  | 43/60 [02:00<00:03,  4.42it/s, est. speed input: 6002.44 toks/s, output: 154.88 toks/s][A
+Processed prompts:  73%|███████▎  | 44/60 [02:00<00:03,  4.07it/s, est. speed input: 6150.74 toks/s, output: 159.31 toks/s][A
+Processed prompts:  75%|███████▌  | 45/60 [02:01<00:05,  2.92it/s, est. speed input: 6251.53 toks/s, output: 163.66 toks/s][A
+Processed prompts:  77%|███████▋  | 46/60 [02:01<00:04,  2.83it/s, est. speed input: 6260.28 toks/s, output: 168.47 toks/s][A
+Processed prompts:  80%|████████  | 48/60 [02:02<00:03,  3.65it/s, est. speed input: 6416.15 toks/s, output: 178.74 toks/s][A
+Processed prompts:  82%|████████▏ | 49/60 [02:02<00:03,  3.00it/s, est. speed input: 6487.55 toks/s, output: 183.43 toks/s][A
+Processed prompts:  83%|████████▎ | 50/60 [02:03<00:03,  2.62it/s, est. speed input: 6499.38 toks/s, output: 188.19 toks/s][A
+Processed prompts:  85%|████████▌ | 51/60 [02:04<00:04,  1.97it/s, est. speed input: 6604.31 toks/s, output: 192.58 toks/s][A
+Processed prompts:  87%|████████▋ | 52/60 [02:05<00:05,  1.46it/s, est. speed input: 6744.91 toks/s, output: 196.68 toks/s][A
+Processed prompts:  88%|████████▊ | 53/60 [02:05<00:03,  1.86it/s, est. speed input: 6765.05 toks/s, output: 202.36 toks/s][A
+Processed prompts:  90%|█████████ | 54/60 [02:06<00:04,  1.25it/s, est. speed input: 6765.10 toks/s, output: 206.21 toks/s][A
+Processed prompts:  92%|█████████▏| 55/60 [02:06<00:03,  1.63it/s, est. speed input: 6784.48 toks/s, output: 211.06 toks/s][A
+Processed prompts:  93%|█████████▎| 56/60 [02:07<00:02,  1.65it/s, est. speed input: 6778.93 toks/s, output: 215.29 toks/s][A
+Processed prompts:  97%|█████████▋| 58/60 [02:09<00:01,  1.43it/s, est. speed input: 6883.94 toks/s, output: 224.80 toks/s][A
+Processed prompts:  98%|█████████▊| 59/60 [02:10<00:00,  1.07it/s, est. speed input: 6859.54 toks/s, output: 228.68 toks/s][A
+Processed prompts: 100%|██████████| 60/60 [02:11<00:00,  1.19it/s, est. speed input: 6850.48 toks/s, output: 234.71 toks/s][AProcessed prompts: 100%|██████████| 60/60 [02:11<00:00,  2.19s/it, est. speed input: 6850.48 toks/s, output: 234.71 toks/s]
+
+final processing: 0it [00:00, ?it/s][ARunning generate_until requests:   2%|▏         | 1/60 [29:00<28:31:51, 1740.87s/it]final processing: 60it [00:00, 187804.66it/s]
+Running generate_until requests: 100%|██████████| 60/60 [29:00<00:00, 29.01s/it]    
+2026-02-01:04:27:03,407 INFO     [evaluation_tracker.py:207] Saving results aggregated
+2026-02-01:04:27:03,418 INFO     [evaluation_tracker.py:291] Saving per-sample results for: aime24_figures
+2026-02-01:04:27:03,467 INFO     [evaluation_tracker.py:291] Saving per-sample results for: aime24_nofigures
+[rank0]:[W201 04:27:08.892462080 ProcessGroupNCCL.cpp:1250] Warning: WARNING: process group has NOT been destroyed before we destruct ProcessGroupNCCL. On normal program exit, the application should call destroy_process_group to ensure that any pending NCCL operations have finished in this process. In rare cases this process can exit before this point and block the progress of another member of the process group. This constraint has always been present,  but this warning has only been added since PyTorch 2.4 (function operator())
+/home/cfiltlab/23d0372/miniconda3/envs/llm-env/lib/python3.10/multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 1 leaked shared_memory objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
